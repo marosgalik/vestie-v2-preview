@@ -1,0 +1,6 @@
+{
+  "mode": "demo",
+  "demo": true,
+  "storageNs": "vm2",
+  "allowScreenshots": true
+}
